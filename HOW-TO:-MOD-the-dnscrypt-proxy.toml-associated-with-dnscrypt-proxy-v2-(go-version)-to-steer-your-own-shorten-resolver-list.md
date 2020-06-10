@@ -9,7 +9,7 @@ If you failed to do so, it would still bump down and you are nobody but an examp
 
 It’s frankly easy to change the default of resolvers. Now let’s take a one minute journey of HOW TO with the enclosed picture.
 
-Do you remember my-list in [HOW TO: change or recreate data](https://github.com/AZ-X/WPF-GO-dnscrypt-proxy-md/wiki/HOW-TO:-change-or-recreate-data) and [ HOW TO: verify an existing file base on the known signature](https://github.com/AZ-X/WPF-GO-dnscrypt-proxy-md/wiki/HOW-TO:-verify-an-existing-file-base-on-the-known-signature)?
+Do you remember my-list in [README](https://github.com/AZ-X/WPF-GO-dnscrypt-proxy-md/blob/master/README.md) and [ HOW TO: verify an existing file base on the known signature](https://github.com/AZ-X/WPF-GO-dnscrypt-proxy-md/wiki/HOW-TO:-verify-an-existing-file-base-on-the-known-signature)?
 
 Let’s go:
 ![show](https://github.com/AZ-X/MEDIA/blob/master/PNG/WPF-DPMD-WIKI/MOD.png?raw=true)
